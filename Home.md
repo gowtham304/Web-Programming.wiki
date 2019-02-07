@@ -1,1 +1,30 @@
+MY Wiki.
+# ICP1
+
+## Task1
+
+***
+
+
+ Installed WebStorm in my computer.
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02%20(3).png)
+### Github account
+https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-07.png
+## HDML PAGE
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-07%20(1).png)
+In the above HTML page I have added 4 block elements and inline elements.
+
+The block elements which I used are: 1. div (Division Tag) 2. p (Paragraph Tag) 3. H1 (Heading Tag) 4. H2 (Heading Tag) 5. ol (Order List Tag) 6. ul (Unorder List Tag)
+
+The inline elements which I used are: 1. span (Span Tag) 2. img (Image Tag) 3. b (Bold Tag) 4. a (Anchor Tag) 5. em (Emphasis Tag)
+
+I have also added images which are clickable i.e., they are redirected to other page when clicked, I did this by using Target="_blank" attribute.
 ![](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task1/Ms%20dhoni/MS-Dhoni10.jpg)
+
+I have even added a relevant YouTube video by using iframe tag.
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task1/Ms%20dhoni/A%20Tribute%20to%20MS%20Dhoni.mp4)
+# TASK2
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02%20(1).png)
+
+
