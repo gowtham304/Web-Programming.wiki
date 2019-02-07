@@ -47,11 +47,9 @@ I have even added a relevant YouTube video by using iframe tag.
 ## TASK3
 
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02%20(2).png)
-I have written the code for TicTac by creating 3x3 table using <table>. I have create 3 rows by using <tr> and columns by diving the rows using <td> later i removed the border to make a tictac game table.
 
-Here ends my wiki for ICP1.
+I have written the code for Tictac by creating 3*3 table using. I have created 3 rows and columns by diving the rows . Later I removed the border to make a tictac game table .
 
-I have written the code for Tictac by creating 3*3 table using <table>. I have created 3 rows by using <tr> and columns by diving the rows <td> . Later I removed the border to make a tictac game table 
 Here ends my wiki for ICP1
 
 
