@@ -43,6 +43,14 @@ I have even added a relevant YouTube video by using iframe tag.
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/7.png)
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/8.png)
 
+## TASK3
+
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02%20(2).png)
+I have written the code for TicTac by creating 3x3 table using <table>. I have create 3 rows by using <tr> and columns by diving the rows using <td> later i removed the border to make a tictac game table.
+
+Here ends my wiki for ICP1.
+
+
 
 
 
