@@ -25,6 +25,7 @@ I have also added images which are clickable i.e., they are redirected to other 
 
 I have even added a relevant YouTube video by using iframe tag.
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task1/Ms%20dhoni/A%20Tribute%20to%20MS%20Dhoni.mp4)
+
 # TASK2
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02%20(1).png)
  Downloaded the source code and ran the code given in the in-class folder. Later, I have added 3 images in the html page. 1.Removed the sign-in button and added bell-notification icon in the navigation-bar block.
@@ -32,6 +33,16 @@ I have even added a relevant YouTube video by using iframe tag.
 
 2.User-icon int he navigation-bar block
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/AIQ61.png)
+
+3.recently used picture right below the google search bar.
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/2.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/3.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/4.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/5.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/6.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/7.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Task2/google%20home%20page/8.png)
+
 
 
 
