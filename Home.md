@@ -7,9 +7,10 @@ MY Wiki.
 
 
  Installed WebStorm in my computer.
-![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02%20(3).png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-06.png)
+
 ### Github account
-https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-07.png
+![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-07.png)
 ## HDML PAGE
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-02.png)
 ![s](https://github.com/gowtham304/Web-Programming/blob/master/ICP1/Screenshots/2019-02-07%20(1).png)
