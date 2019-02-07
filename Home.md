@@ -51,7 +51,8 @@ I have written the code for TicTac by creating 3x3 table using <table>. I have c
 
 Here ends my wiki for ICP1.
 
-
+I have written the code for Tictac by creating 3*3 table using <table>. I have created 3 rows by using <tr> and columns by diving the rows <td> . Later I removed the border to make a tictac game table 
+Here ends my wiki for ICP1
 
 
 
