@@ -5,7 +5,27 @@ kranthi kiran reddy Class id - 29
 ## Task-1 Course Registration Application
 
 --> Created a login/sign page, which consists of a sign up button and login button.
+
 ![Login/signup](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/user%20page.jpg)
+
+--> The login button helps to login into the application and if its a new user he can u the sign up button to sign up and can login using those credentials.
+
+![login details](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/web/login%20page.jpg)
+
+-->created a page in which user can enter his details for sign-up.
+
+![profile](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/web/profile%20page.jpg)
+
+--> user can view his profile by using the profile link in the navigation bar.
+
+![enrool](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/web/enrollements.jpg)
+
+--> user can enroll into the courses he wants by clicking the enroll link in the navigation bar, which will navigate him to the enrollments page where he can click the enrool button to enroll.
+
+![my enrollments](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/web/enrolled.jpg)
+
+-->user can view the courses he enrolled by clicking the my enrollments in navigation bar.
+
 ## Task 2: Social Login mobile application
 
 This android application has two pages. 1.Login page 2.Welcome page
@@ -16,9 +36,14 @@ User can login using his application account or via social login i.e., using his
 
 1.On logging in using application account, user is navigated to the Welcome page displaying user details.
 
-On logging in using facebook account, user is navigated to the Welcome page displaying user details from his facebook account
+![home](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/mobile/m%20login%20page.jpg)
 
-On logging in using google account, user is navigated to the Welcome page displaying user details from his google account
+-->Created a home page which consists of two text inputs one for username and other for password credentials and a link to login with facebook and link to login with google account.
 
-‘LOGOUT’ button logs out user from his logged in(Facebook/Google/Application) account and navigates him back to the login page.
+![google](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/mobile/g%20mail%20login.jpg)
 
+--> a output page of logging in with google in shown
+
+![op](https://github.com/gowtham304/Web-Programming/blob/master/lab%203/documentation/mobile/m%20user%20details%20page.jpg)
+
+--> after login user can see his details.
