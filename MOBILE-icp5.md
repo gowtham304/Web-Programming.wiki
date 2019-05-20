@@ -1,10 +1,10 @@
-###team 7
+## team 7
 
-##Mobile ICP 5
+## Mobile ICP 5
 
-Bhavaz akula
-Kranthi kiran reddy vanga
-Gowtham Varma Vegesna
+### Bhavaz akula
+### Kranthi kiran reddy vanga
+### Gowtham Varma Vegesna
 Youtube Link: https://youtu.be/wcJeHcgX26o
 
 SQLite ICP:
